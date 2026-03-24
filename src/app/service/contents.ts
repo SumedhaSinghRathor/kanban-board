@@ -36,4 +36,8 @@ export class Contents {
   deleteShow(id: number): Observable<void> {
     return this.http.delete<void>(`${this.apiUrl}/${id}`)
   }
+
+  editStatus(id: number, status: string): Observable<Show> {
+    return this.http.patch<Show>(`${this.apiUrl}/${id}`, { status })
+  }
 }

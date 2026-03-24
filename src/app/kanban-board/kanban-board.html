@@ -1,21 +1,22 @@
 <section class="p-2">
   <h1 class="text-center text-2xl font-black">Kanban Board but its anime</h1>
   <div class="border flex p-2 gap-2 items-center mt-3 rounded">
-    <input type="text" placeholder="Enter a new task" class="grow px-2 py-1 border rounded outline-0 text-end"
+    <input type="text" placeholder="Enter a new task" class="grow px-2 py-1 border rounded outline-0"
       [(ngModel)]="newTitle" />
 
     <select [(ngModel)]="newStatus" name="" class="border px-2 py-1 rounded">
-      <option *ngFor="let st of status" [value]="st">{{ st }}</option>
+      <option *ngFor="let st of status" [value]="st.status">{{ st.status }}</option>
     </select>
 
     <button (click)="addShow()" class="px-4 py-1 border rounded">Add</button>
   </div>
 
   <div class="grid grid-cols-5 gap-3 mt-4" *ngIf="shows$ | async as shows">
-    <div *ngFor="let st of status" class="w-full border rounded p-2">
-      <div class="text-center font-medium mb-2">{{ st }}</div>
+    <div *ngFor="let st of status" class="w-full border rounded p-2" [ngClass]="[st.background, st.border]"
+      (dragover)="onDragOver($event)" (drop)="onDrop(st.status)">
+      <div class="text-center font-bold mb-2">{{ st.status }}</div>
       <ng-container *ngFor="let show of shows">
-        <div *ngIf="show.status === st"
+        <div draggable="true" (dragstart)="onDragStart(show)" *ngIf="show.status === st.status"
           class="border flex justify-between items-center px-2 py-1 bg-white rounded shadow cursor-move mt-2">
           <span>{{show.content}}</span><i class="bx bx-x hover:bg-gray-400/20 cursor-pointer"
             (click)="deleteShow(show.id)"></i>
