@@ -1,0 +1,23 @@
+<section class="p-2">
+  <h1 class="text-center text-2xl font-black">Kanban Board but its anime</h1>
+  <div class="border flex p-2 gap-2 items-center mt-3 rounded">
+    <input
+      type="text"
+      placeholder="Enter a new task"
+      class="grow px-2 py-1 border rounded outline-0 text-end"
+    />
+
+    <select name="" class="border px-2 py-1 rounded">
+      <option *ngFor="let st of status" value="{{ st }}">{{ st }}</option>
+    </select>
+
+    <button class="px-4 py-1 border rounded">Add</button>
+  </div>
+
+  <div class="grid grid-cols-5 gap-3 mt-4">
+    <div *ngFor="let st of status" class="w-full border rounded p-2">
+      <div class="text-center font-medium mb-2">{{ st }}</div>
+      <div class=""></div>
+    </div>
+  </div>
+</section>
