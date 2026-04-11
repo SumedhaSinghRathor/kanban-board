@@ -3,362 +3,446 @@
     {
       "id": "1",
       "content": "Death Note",
+      "demographic": "Shoneinen",
       "status": "Finished"
     },
     {
       "id": "2",
       "content": "Ouran High School Host Club",
+      "demographic": "Shoujosei",
       "status": "Finished"
     },
     {
       "id": "3",
       "content": "Mob Psycho 100",
+      "demographic": "Shoneinen",
       "status": "Finished"
     },
     {
       "id": "4",
       "content": "Kaguya-sama: Love Is War",
+      "demographic": "Shoneinen",
       "status": "Finished"
     },
     {
       "id": "5",
       "content": "The Disastrous Life of Saiki K",
+      "demographic": "Shoneinen",
       "status": "Finished"
     },
     {
       "id": "6",
       "content": "Yuri!!! on Ice",
+      "demographic": "Shoujosei",
       "status": "Finished"
     },
     {
       "id": "7",
       "content": "Buddy Daddies",
+      "demographic": "Shoneinen",
       "status": "Finished"
     },
     {
       "id": "8",
       "content": "Wotakoi: Love Is Hard for Otaku",
+      "demographic": "Shoujosei",
       "status": "Finished"
     },
     {
       "id": "9",
       "content": "Tomo-chan Is a Girl!",
+      "demographic": "Shoneinen",
       "status": "Finished"
     },
     {
       "id": "10",
       "content": "Devilman Crybaby",
+      "demographic": "Shoneinen",
       "status": "Finished"
     },
     {
       "id": "11",
       "content": "Life Lessons with Uramichi Oniisan",
+      "demographic": "Shoujosei",
       "status": "Finished"
     },
     {
       "id": "12",
       "content": "Sasaki and Miyano",
+      "demographic": "Shoujosei",
       "status": "Finished"
     },
     {
       "id": "13",
       "content": "SK8 the Infinity",
+      "demographic": "Shoneinen",
       "status": "Finished"
     },
     {
       "id": "14",
       "content": "Ooku: The Inner Chambers",
+      "demographic": "Shoujosei",
       "status": "Finished"
     },
     {
       "id": "15",
       "content": "Kamisama Kiss",
+      "demographic": "Shoujosei",
       "status": "Finished"
     },
     {
       "id": "16",
       "content": "Yona of the Dawn",
+      "demographic": "Shoujosei",
       "status": "Finished"
     },
     {
       "id": "17",
       "content": "Princess Jellyfish",
+      "demographic": "Shoujosei",
       "status": "Finished"
     },
     {
       "id": "19",
       "content": "Fruits Basket",
+      "demographic": "Shoujosei",
       "status": "In the Middle Of"
     },
     {
       "id": "20",
       "content": "TRIGUN",
+      "demographic": "Shoneinen",
       "status": "In the Middle Of"
     },
     {
       "id": "21",
       "content": "From Me to You: Kimi ni Todoke",
+      "demographic": "Shoujosei",
       "status": "In the Middle Of"
     },
     {
       "id": "22",
       "content": "Cardcaptor Sakura",
+      "demographic": "Shoujosei",
       "status": "In the Middle Of"
     },
     {
       "id": "23",
       "content": "Love Through a Prism",
+      "demographic": "Shoujosei",
       "status": "In the Middle Of"
     },
     {
       "id": "24",
       "content": "Chainsaw Man",
+      "demographic": "Shoneinen",
       "status": "Keep Up With"
     },
     {
       "id": "25",
       "content": "The Case Study of Vanitas",
+      "demographic": "Shoneinen",
       "status": "Keep Up With"
     },
     {
       "id": "26",
       "content": "Haikyuu",
+      "demographic": "Shoneinen",
       "status": "Keep Up With"
     },
     {
       "id": "27",
       "content": "Skip and Loafer",
+      "demographic": "Shoneinen",
       "status": "Keep Up With"
     },
     {
       "id": "28",
       "content": "Apothecary Diaries",
+      "demographic": "Shoneinen",
       "status": "Keep Up With"
     },
     {
       "id": "29",
       "content": "The Summer Hikaru Died",
+      "demographic": "Shoneinen",
       "status": "Keep Up With"
     },
     {
       "id": "30",
       "content": "Tamon's B-Side",
+      "demographic": "Shoujosei",
       "status": "Keep Up With"
     },
     {
       "id": "31",
       "content": "Journal with Witch",
+      "demographic": "Shoujosei",
       "status": "Keep Up With"
     },
     {
       "id": "32",
       "content": "Hana-Kimi",
+      "demographic": "Shoujosei",
       "status": "Keep Up With"
     },
     {
       "id": "33",
       "content": "Spy X Family",
+      "demographic": "Shoneinen",
       "status": "Left"
     },
     {
       "id": "34",
       "content": "Black Butler",
+      "demographic": "Shoneinen",
       "status": "Left"
     },
     {
       "id": "35",
       "content": "Cowboy Bebop",
+      "demographic": "Shoujosei",
       "status": "Left"
     },
     {
       "id": "36",
       "content": "Call of the Night",
+      "demographic": "Shoneinen",
       "status": "Left"
     },
     {
       "id": "37",
       "content": "Jujutsu Kaisen",
+      "demographic": "Shoneinen",
       "status": "Left"
     },
     {
       "id": "38",
       "content": "Bungo Stray Dogs",
+      "demographic": "Shoneinen",
       "status": "Left"
     },
     {
       "id": "39",
       "content": "Banana Fish",
+      "demographic": "Shoujosei",
       "status": "Left"
     },
     {
       "id": "40",
       "content": "Hell's Paradise",
+      "demographic": "Shoneinen",
       "status": "Left"
     },
     {
       "id": "41",
       "content": "Bungo Stray Dogs Wan!",
+      "demographic": "Shoneinen",
       "status": "Left"
     },
     {
       "id": "42",
       "content": "Oshi No Ko",
+      "demographic": "Shoneinen",
       "status": "Left"
     },
     {
       "id": "43",
       "content": "Horimiya",
+      "demographic": "Shoneinen",
       "status": "Left"
     },
     {
       "id": "44",
       "content": "Horimiya: The Missing Pieces",
+      "demographic": "Shoneinen",
       "status": "Left"
     },
     {
       "id": "46",
       "content": "Hunter X Hunter",
+      "demographic": "Shoneinen",
       "status": "Interested In"
     },
     {
       "id": "47",
       "content": "Moriarty the Patriot",
+      "demographic": "Shoneinen",
       "status": "Interested In"
     },
     {
       "id": "48",
       "content": "Assassination Classroom",
+      "demographic": "Shoneinen",
       "status": "Interested In"
     },
     {
       "id": "49",
       "content": "Violet Evergarden",
+      "demographic": "Shoneinen",
       "status": "Interested In"
     },
     {
       "id": "50",
       "content": "Fullmetal Alchemist: Brotherhood",
+      "demographic": "Shoneinen",
       "status": "Interested In"
     },
     {
       "id": "51",
       "content": "Another",
+      "demographic": "Shoneinen",
       "status": "Interested In"
     },
     {
       "id": "52",
       "content": "Orange",
+      "demographic": "Shoujosei",
       "status": "Interested In"
     },
     {
       "id": "53",
       "content": "Land of the Lustrous",
+      "demographic": "Shoneinen",
       "status": "Interested In"
     },
     {
       "id": "54",
       "content": "Lycoris Recoil",
+      "demographic": "Shoneinen",
       "status": "Interested In"
     },
     {
       "id": "55",
       "content": "Ya Boy Kongming!",
+      "demographic": "Shoneinen",
       "status": "Interested In"
     },
     {
       "id": "56",
       "content": "The Ice Guy and His Cool Female Colleague",
+      "demographic": "Shoujosei",
       "status": "Interested In"
     },
     {
       "id": "57",
       "content": "Natsuyuki Rendezvous",
+      "demographic": "Shoujosei",
       "status": "Interested In"
     },
     {
       "id": "58",
       "content": "Raven of the Inner Palace",
+      "demographic": "Shoujosei",
       "status": "Interested In"
     },
     {
       "id": "59",
       "content": "Special A",
+      "demographic": "Shoujosei",
       "status": "Interested In"
     },
     {
       "id": "60",
       "content": "Delicious in Dungeon",
+      "demographic": "Shoneinen",
       "status": "Interested In"
     },
     {
       "id": "61",
       "content": "Code Geass: Lelouch of the Rebellion",
+      "demographic": "Shoneinen",
       "status": "Interested In"
     },
     {
       "id": "62",
       "content": "X / 1999",
+      "demographic": "Shoujosei",
       "status": "Interested In"
     },
     {
       "id": "63",
       "content": "Lovely ★ Complex",
+      "demographic": "Shoujosei",
       "status": "Interested In"
     },
     {
       "id": "64",
       "content": "Monthly Girls' Nozaki-kun",
+      "demographic": "Shoneinen",
       "status": "Interested In"
     },
     {
       "id": "65",
       "content": "Chihayafuru",
+      "demographic": "Shoujosei",
       "status": "Interested In"
     },
     {
       "id": "66",
       "content": "Jaadugar: A Witch in Mongolia",
+      "demographic": "Shoujosei",
       "status": "Interested In"
     },
     {
       "id": "67",
       "content": "Champignon Witch",
+      "demographic": "Shoujosei",
       "status": "Interested In"
     },
     {
       "id": "68",
       "content": "Natsume's Book of Friends",
+      "demographic": "Shoujosei",
       "status": "Interested In"
     },
     {
       "id": "69",
       "content": "This Monster Wants to Eat Me",
+      "demographic": "Shoujosei",
       "status": "Interested In"
     },
     {
       "id": "70",
       "content": "7th Time Loop: The Villainess Enjoys a Carefree Life Married to Her Worst Enemy!",
+      "demographic": "Shoujosei",
       "status": "Interested In"
     },
     {
       "id": "45",
       "content": "Agents of the Four Seasons: Dance of Spring",
+      "demographic": "Shoujosei",
       "status": "Interested In"
     },
     {
       "id": "71",
       "content": "Witch Hat Atelier",
+      "demographic": "Shoneinen",
       "status": "Interested In"
     },
     {
       "id": "72",
       "content": "Akane-banashi",
+      "demographic": "Shoneinen",
       "status": "Interested In"
     },
     {
       "id": "18",
       "content": "April Showers Bring May Flowers",
+      "demographic": "Shoneinen",
       "status": "Interested In"
+    },
+    {
+      "id": "73",
+      "content": "Marriage Toxin",
+      "demographic": "Shoneinen",
+      "status": "In the Middle Of"
+    },
+    {
+      "id": "by6WlZms_CU",
+      "content": "The Ramparts of Ice",
+      "status": "Keep Up With",
+      "demographic": "Shoneinen"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

@@ -8,6 +8,24 @@
       <option *ngFor="let st of status" [value]="st.status">{{ st.status }}</option>
     </select>
 
+    <div class="border px-2 py-1 rounded flex gap-2">
+      <label class="px-2 rounded-full cursor-pointer" [ngClass]="{
+          'bg-white': newDemographic !== 'Shoujosei',
+          'bg-pink-500 text-white font-bold': newDemographic === 'Shoujosei'
+        }">
+        <input type="radio" name="demo" class="hidden" id="Shoujosei" value="Shoujosei" [(ngModel)]="newDemographic" />
+        Shoujosei
+      </label>
+
+      <label class="px-2 rounded-full cursor-pointer" [ngClass]="{
+          'bg-white': newDemographic !== 'Shoneinen',
+          'bg-blue-500 text-white font-bold': newDemographic === 'Shoneinen'
+        }">
+        <input type="radio" name="demo" class="hidden" id="Shoneinen" value="Shoneinen" [(ngModel)]="newDemographic" />
+        Shoneinen
+      </label>
+    </div>
+
     <button (click)="addShow()" class="px-4 py-1 border rounded">Add</button>
   </div>
 
@@ -15,11 +33,22 @@
     <div *ngFor="let st of status" class="w-full border rounded p-2" [ngClass]="[st.background, st.border]"
       (dragover)="onDragOver($event)" (drop)="onDrop(st.status)">
       <div class="text-center font-bold mb-2">{{ st.status }}</div>
+      <ng-container *ngIf="getStatusDemographicStats(shows, st.status) as stats">
+        <div class="flex gap-1">
+          <div class="bg-pink-600 h-8 rounded text-white flex justify-center items-center"
+            title="Shoujosei: {{ stats.shoujoseiPct }}%" [style.width.%]="stats.shoujoseiPct">{{stats.shoujoseiPct}}%
+          </div>
+          <div class="bg-blue-600 h-8 rounded text-white flex justify-center items-center"
+            title="Shoneinen: {{ stats.shoneinenPct }}%" [style.width.%]="stats.shoneinenPct">{{stats.shoneinenPct}}%
+          </div>
+        </div>
+      </ng-container>
       <ng-container *ngFor="let show of shows">
         <div draggable="true" (dragstart)="onDragStart(show)" *ngIf="show.status === st.status"
+          [title]="'Demographic: ' +  show.demographic"
           class="border flex justify-between items-center px-2 py-1 bg-white rounded shadow cursor-move mt-2">
-          <span>{{show.content}}</span><i class="bx bx-x hover:bg-gray-400/20 cursor-pointer"
-            (click)="deleteShow(show.id)"></i>
+          <span>{{show.content}}</span>
+          <i class="bx bx-x hover:bg-gray-400/20 cursor-pointer" (click)="deleteShow(show.id)"></i>
         </div>
       </ng-container>
     </div>
