@@ -418,7 +418,7 @@
       "id": "71",
       "content": "Witch Hat Atelier",
       "demographic": "Shoneinen",
-      "status": "Interested In"
+      "status": "Keep Up With"
     },
     {
       "id": "72",
@@ -431,18 +431,6 @@
       "content": "April Showers Bring May Flowers",
       "demographic": "Shoneinen",
       "status": "Interested In"
-    },
-    {
-      "id": "73",
-      "content": "Marriage Toxin",
-      "demographic": "Shoneinen",
-      "status": "In the Middle Of"
-    },
-    {
-      "id": "by6WlZms_CU",
-      "content": "The Ramparts of Ice",
-      "status": "Keep Up With",
-      "demographic": "Shoneinen"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
